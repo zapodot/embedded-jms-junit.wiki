@@ -1,0 +1,2 @@
+# Embedded JMS JUnit @Rule
+
